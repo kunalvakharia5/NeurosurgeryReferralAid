@@ -1,4 +1,4 @@
-const CACHE_NAME = 'neuro-ref-v2';
+const CACHE_NAME = 'neuro-ref-v3';
 const urlsToCache = [
   './',
   './index.html',
